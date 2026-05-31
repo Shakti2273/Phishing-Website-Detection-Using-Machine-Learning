@@ -1,5 +1,5 @@
 # PhishGuard — Phishing Website Detection Using Machine Learning
-**By Shakti Swarup Dash | Roll No. 2201292273**
+**By Shakti Swarup Dash |**
 
 ---
 
